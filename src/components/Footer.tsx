@@ -157,10 +157,6 @@ export const Footer: React.FC<FooterProps> = ({
               Website Terms
             </button>
           </div>
-
-          <div className="text-[11px] text-slate-500 italic text-center sm:text-right">
-            Development-stage financial intelligence platform. Illustrative product information is subject to change.
-          </div>
         </div>
 
       </div>
